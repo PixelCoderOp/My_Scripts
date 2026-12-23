@@ -19,9 +19,15 @@ No recibe argumentos, se ejecuta directo y muestra el reporte completo.
 Ejemplo de salida
 
 [*] Disco Actual: /dev/sda1
+
 [*] Espacio [Espacio Usado Disponible] : 110G 42G 67G
+
 [*] Usuarios conectados: xploit seat0 ...
+
 [*] El porcentaje de uso del disco es de 39%
+
 [*] El disco esta en estado optimo de espacio
+
 [+] ssh: Activo
+
 [-] nginx: No Activo
